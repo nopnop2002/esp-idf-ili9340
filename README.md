@@ -58,8 +58,8 @@ __TFT MISO is not use.__
 
 # Tested TFT   
 - M5Stack   
-- Shenzhen Jingcal Intelligent 3.5" ST7796 320x480 (ESP32-3248S035R)   
-- Shenzhen Jingcal Intelligent 2.8" ILI9341 240x320 (ESP32-2432S028R)   
+- Shenzhen Jingcai Intelligent 3.5" ST7796 320x480 (ESP32-3248S035R)   
+- Shenzhen Jingcai Intelligent 2.8" ILI9341 240x320 (ESP32-2432S028R)   
 - 4.0" ST7796 320x480   
 - 3.2" ILI9341 240x320   
 - 2.8" ILI9341 240x320   
@@ -80,8 +80,8 @@ __TFT MISO is not use.__
 __A note about RESET__   
 Pull Up of the RESET pin may be required. I inserted a 100 ohm resistor between Vcc and RESET.   
 
-### Shenzhen Jingcal Intelligent Product   
-Shenzhen Jingcal Intelligent offers these products.   
+### Shenzhen Jingcai Intelligent Product   
+Shenzhen Jingcai Intelligent offers these products.   
 All of these are SPI interface products.   
 
 |Model|Size(Inch)|SoC|TFT|Width(Pixel)|Height(Pixel)|Touch|
@@ -147,7 +147,7 @@ Left:4.0" Right:2.4"
 
 ---
 
-# Shenzhen Jingcal Intelligent 3.5" ST7796 320x480
+# Shenzhen Jingcai Intelligent 3.5" ST7796 320x480
 Vendor part number is ESP32-3248S035C/R.   
 The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/3.5inch_ESP32-3248S035/3.5inch_ESP32-3248S035).   
 
@@ -181,7 +181,7 @@ Left:2.4" Right:2.8"
 
 ---
 
-# Shenzhen Jingcal Intelligent 2.8" ILI9341 240x320
+# Shenzhen Jingcai Intelligent 2.8" ILI9341 240x320
 Vendor part number is ESP32-2432S028R.   
 The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/2.8inch_ESP32-2432S028R/2.8inch_ESP32-2432S028R).   
 
