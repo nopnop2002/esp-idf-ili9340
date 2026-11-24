@@ -60,6 +60,7 @@ __TFT MISO is not use.__
 - M5Stack   
 - Shenzhen Jingcai Intelligent 3.5" ST7796 320x480 (ESP32-3248S035R)   
 - Shenzhen Jingcai Intelligent 2.8" ILI9341 240x320 (ESP32-2432S028R)   
+- Shenzhen Jingcai Intelligent 2.4" ILI9341 240x320 (ESP32-2432S024R)   
 - 4.0" ST7796 320x480   
 - 3.2" ILI9341 240x320   
 - 2.8" ILI9341 240x320   
@@ -96,7 +97,7 @@ All of these are SPI interface products.
 |ESP32-3248S035C|3.5|ESP32|ST7796|320|480|CST820(*)|
 |ESP32-3248S035R|3.5|ESP32|ST7796|320|480|XPT2046|
 
-![Shenzhen_Jingcal_Intelligent](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/eda884bb-9fac-40ea-8396-d77bb0de074b)
+<img width="864" height="576" alt="Shenzhen_Jingcai_Intelligent" src="https://github.com/user-attachments/assets/5e8c3569-51e9-4d3c-bc03-7e80adc397fe" />
 
 __ESP32-2424S012N/C is Round Display.__
 
@@ -189,6 +190,15 @@ The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/
 ![ESP32-2432S028R-1](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/e9e4b502-4063-49b2-b58a-d60aeccdd380)
 ![ESP32-2432S028R-2](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/d6d6cc27-463a-4ad5-a739-441d6ebdc037)
 
+---
+
+# Shenzhen Jingcai Intelligent 2.4" ILI9341 240x320
+Vendor part number is ESP32-2432S024R.   
+The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/2.4inch_ESP32-2432S024/2.4inch_ESP32-2432S024).   
+
+<img width="659" height="486" alt="config-ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/9f98da42-5f31-422b-8700-3cfee66c2980" />
+<img width="864" height="576" alt="ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/c72fe9f3-28b9-4da5-afc3-8720fc80b74c" />
+<img width="864" height="576" alt="ESP32-2432S024R-2" src="https://github.com/user-attachments/assets/6fc68bf7-6e1f-4595-ae62-1588b7ab4255" />
 
 ---
 
@@ -525,7 +535,6 @@ See [here](https://github.com/nopnop2002/esp-idf-ili9340/issues/39) about physic
 
 ### Using ESP32-3248S035R   
 This module also has an XPT2046.   
-![ESP32-3248S035-2](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/56d7bc3b-ab03-4486-bd51-bc16d6138d1c)
 ![ESP32-3248S035-3](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/bed91135-fd74-4789-949e-f9c8398b565f)
 
 XPT2046 uses the same SPI bus as TFT.   
@@ -534,12 +543,19 @@ XPT2046's SCLK and MOSI use the same GPIO as the TFT.
 
 ### Using ESP32-2432S028R   
 This module also has an XPT2046.   
-![ESP32-2432S028R-2](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/af351771-6c08-4949-b541-1c9d35e97c8e)
 ![ESP32-2432S028R-3](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/4cdd0bed-a248-4a69-83aa-5c44e2f2e02d)
 
 XPT2046 uses a different SPI bus than TFT.   
 XPT2046's SCLK and MOSI use separate GPIOs from the TFT.   
 ![config-ESP32-2432S028R-2](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/65679e0c-c08f-4dca-bc2a-13f9f52dadd4)
+
+### Using ESP32-2432S024R   
+This module also has an XPT2046.   
+<img width="864" height="576" alt="ESP32-2432S024R-3" src="https://github.com/user-attachments/assets/fdbae836-51e6-4945-8b29-5a4de386dfa0" />
+
+XPT2046 uses the same SPI bus as TFT.   
+XPT2046's SCLK and MOSI use the same GPIO as the TFT.   
+<img width="659" height="486" alt="config-ESP32-2432S024R-2" src="https://github.com/user-attachments/assets/3efbf926-dfff-4df4-80d0-49675efb1904" />
 
 ### Calibration   
 Keep touching the point.   
