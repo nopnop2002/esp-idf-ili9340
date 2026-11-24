@@ -139,15 +139,6 @@ PNG icon
 
 ---
 
-# 4.0" ST7796S 320x480
-
-![config-st7796](https://user-images.githubusercontent.com/6020549/101022680-0e49c380-35b5-11eb-914f-f522b33bb49a.jpg)
-
-Left:4.0" Right:2.4"
-![4_0_st779s](https://user-images.githubusercontent.com/6020549/85913118-e7040300-b86c-11ea-87fd-fdcd97c5bf26.JPG)
-
----
-
 # Shenzhen Jingcai Intelligent 3.5" ST7796 320x480
 Vendor part number is ESP32-3248S035C/R.   
 The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/3.5inch_ESP32-3248S035/3.5inch_ESP32-3248S035).   
@@ -175,6 +166,15 @@ The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/
 <img width="659" height="486" alt="config-ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/9f98da42-5f31-422b-8700-3cfee66c2980" />
 <img width="864" height="576" alt="ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/c72fe9f3-28b9-4da5-afc3-8720fc80b74c" />
 <img width="864" height="576" alt="ESP32-2432S024R-2" src="https://github.com/user-attachments/assets/6fc68bf7-6e1f-4595-ae62-1588b7ab4255" />
+
+---
+
+# 4.0" ST7796S 320x480
+
+![config-st7796](https://user-images.githubusercontent.com/6020549/101022680-0e49c380-35b5-11eb-914f-f522b33bb49a.jpg)
+
+Left:4.0" Right:2.4"
+![4_0_st779s](https://user-images.githubusercontent.com/6020549/85913118-e7040300-b86c-11ea-87fd-fdcd97c5bf26.JPG)
 
 ---
 
