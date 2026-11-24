@@ -158,6 +158,26 @@ The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/
 
 ---
 
+# Shenzhen Jingcai Intelligent 2.8" ILI9341 240x320
+Vendor part number is ESP32-2432S028R.   
+The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/2.8inch_ESP32-2432S028R/2.8inch_ESP32-2432S028R).   
+
+![config-ESP32-2432S028R-1](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/317e365c-3c1a-4c6f-9c14-f07feacbd4d8)
+![ESP32-2432S028R-1](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/e9e4b502-4063-49b2-b58a-d60aeccdd380)
+![ESP32-2432S028R-2](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/d6d6cc27-463a-4ad5-a739-441d6ebdc037)
+
+---
+
+# Shenzhen Jingcai Intelligent 2.4" ILI9341 240x320
+Vendor part number is ESP32-2432S024R.   
+The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/2.4inch_ESP32-2432S024/2.4inch_ESP32-2432S024).   
+
+<img width="659" height="486" alt="config-ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/9f98da42-5f31-422b-8700-3cfee66c2980" />
+<img width="864" height="576" alt="ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/c72fe9f3-28b9-4da5-afc3-8720fc80b74c" />
+<img width="864" height="576" alt="ESP32-2432S024R-2" src="https://github.com/user-attachments/assets/6fc68bf7-6e1f-4595-ae62-1588b7ab4255" />
+
+---
+
 # 3.2" ILI9341 240x320
 # 2.8" ILI9341 240x320
 # 2.4" ILI9341 240x320
@@ -179,26 +199,6 @@ Left:2.8" Right:2.4"
 
 Left:2.4" Right:2.8"
 ![screen_st7789_240x320](https://github.com/user-attachments/assets/ccb5335d-2800-4300-a91e-182e07772c3d)
-
----
-
-# Shenzhen Jingcai Intelligent 2.8" ILI9341 240x320
-Vendor part number is ESP32-2432S028R.   
-The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/2.8inch_ESP32-2432S028R/2.8inch_ESP32-2432S028R).   
-
-![config-ESP32-2432S028R-1](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/317e365c-3c1a-4c6f-9c14-f07feacbd4d8)
-![ESP32-2432S028R-1](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/e9e4b502-4063-49b2-b58a-d60aeccdd380)
-![ESP32-2432S028R-2](https://github.com/nopnop2002/esp-idf-ili9340/assets/6020549/d6d6cc27-463a-4ad5-a739-441d6ebdc037)
-
----
-
-# Shenzhen Jingcai Intelligent 2.4" ILI9341 240x320
-Vendor part number is ESP32-2432S024R.   
-The product page is [here](https://github.com/guitionofficial/ESP32-series/tree/master/2.4inch_ESP32-2432S024/2.4inch_ESP32-2432S024).   
-
-<img width="659" height="486" alt="config-ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/9f98da42-5f31-422b-8700-3cfee66c2980" />
-<img width="864" height="576" alt="ESP32-2432S024R-1" src="https://github.com/user-attachments/assets/c72fe9f3-28b9-4da5-afc3-8720fc80b74c" />
-<img width="864" height="576" alt="ESP32-2432S024R-2" src="https://github.com/user-attachments/assets/6fc68bf7-6e1f-4595-ae62-1588b7ab4255" />
 
 ---
 
